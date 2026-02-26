@@ -1,0 +1,3 @@
+I want to learn CI/CD pipeline automation.
+I want to understand Docker and Kubernetes.
+I want to deploy applications on cloud platforms.
